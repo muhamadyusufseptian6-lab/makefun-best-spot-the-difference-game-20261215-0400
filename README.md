@@ -1,8 +1,8 @@
 # TWIN TIDES OF PORT SABLE — 6 harbors, 49 differences, 5 trick types, 3 lantern hints, 1 rising tide
 
-[![make.fun bounty](badge.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![spot the difference](badge.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![play in browser](badge.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/muhamadyusufseptian6-lab/makefun-best-spot-the-difference-game-20261215-0400/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/muhamadyusufseptian6-lab/makefun-best-spot-the-difference-game-20261215-0400/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 Two harbors that should match. One of them is lying.
 
