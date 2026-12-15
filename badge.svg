@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="28" viewBox="0 0 168 28">
+  <rect width="168" height="28" rx="6" fill="#132c4d"/>
+  <circle cx="16" cy="14" r="7" fill="none" stroke="#ffd166" stroke-width="2.4"/>
+  <circle cx="16" cy="14" r="2.2" fill="#06d6a0"/>
+  <text x="30" y="19" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#f4f1de">make.fun bounty</text>
+</svg>
